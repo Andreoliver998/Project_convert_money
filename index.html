@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PayTech converter money</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/x-icon" href="../assets/PayTech.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <img class="img-main" src="../assets/pay.png" alt="Paytech_logo" />
+    </header>
+
+    <main class="container">
+      <div class="container-glow"></div>
+
+      <div class="converter-header">
+        <h1 class="converter-title">Conversor de <span>Moedas</span></h1>
+        <!-- <p class="converter-subtitle">Taxas atualizadas em tempo real</p> -->
+      </div>
+
+      <div class="form-group">
+        <label for="convert">Converter de</label>
+        <div class="select-wrapper">
+          <select name="money-converter" id="convert">
+            <option>R$ Real brasileiro</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="destination-convert">Para</label>
+        <div class="select-wrapper">
+          <select name="money-convert" id="destination-convert">
+            <option value="Dólar">US$ Dólar americano</option>
+            <option value="Euro">€ Euro europeu</option>
+            <option value="Libra">£ Libra esterlina</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="input-value">Valor</label>
+        <input
+          type="Number"
+          inputmode="numeric"
+          id="input-value"
+          placeholder="0,00"
+        />
+      </div>
+
+      <button id="convert-button">
+        <span class="btn-icon">↔</span>
+        <span>Converter</span>
+      </button>
+
+      <section class="value-section">
+        <div class="value-card">
+          <img src="../assets/Real.png" alt="Real brasileiro" class="currency-flag" />
+          <div class="currency-info">
+            <p class="currency">Real Brasileiro</p>
+            <p class="currency-value-to-convert">R$ 0,00</p>
+          </div>
+        </div>
+
+        <div class="arrow-wrapper">
+          <div class="arrow-line"></div>
+          <img class="arrow-img" src="../assets/Arrow.png" alt="arrow-converte-money" />
+          <div class="arrow-line"></div>
+        </div>
+
+        <div class="value-card value-card--result">
+          <img class="img-value-main currency-flag" src="../assets/Dollar.png" alt="Dólar americano" />
+          <div class="currency-info">
+            <p class="currency-value-name">Dólar Americano</p>
+            <p class="currency-value">US$ 0,00</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&#169; 2025 PayTech. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="./scripts.js"></script>
+  </body>
+</html>
